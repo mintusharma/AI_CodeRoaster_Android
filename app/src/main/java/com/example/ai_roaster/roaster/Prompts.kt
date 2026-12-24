@@ -1,11 +1,7 @@
-package com.example.day1_challenge.day4
+package com.example.ai_roaster.roaster
 
-import com.google.firebase.Firebase
 import com.google.firebase.ai.GenerativeModel
-import com.google.firebase.ai.ai
-import com.google.firebase.ai.type.GenerativeBackend
 import com.google.firebase.ai.type.content
-import com.example.day1_challenge.day7.Safe
 
 object Prompts {
 

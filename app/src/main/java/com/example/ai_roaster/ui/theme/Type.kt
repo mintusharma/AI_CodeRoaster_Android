@@ -1,4 +1,4 @@
-package com.example.day1_challenge.ui.theme
+package com.example.ai_roaster.ui.theme
 
 import androidx.compose.material3.Typography
 import androidx.compose.ui.text.TextStyle

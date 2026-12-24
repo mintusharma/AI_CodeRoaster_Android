@@ -1,4 +1,4 @@
-package com.example.day1_challenge
+package com.example.ai_roaster
 
 import androidx.test.platform.app.InstrumentationRegistry
 import androidx.test.ext.junit.runners.AndroidJUnit4

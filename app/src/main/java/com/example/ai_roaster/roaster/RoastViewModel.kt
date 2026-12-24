@@ -1,12 +1,11 @@
-package com.example.day1_challenge.day4
+package com.example.ai_roaster.roaster
 
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.launch
-import com.example.day1_challenge.day4.Prompts.Style
-import com.example.day1_challenge.day7.Safe
+import com.example.ai_roaster.roaster.Prompts.Style
 
 data class RoastUiState(
     val selectedStyle: Style = Style.EXAMPLES,

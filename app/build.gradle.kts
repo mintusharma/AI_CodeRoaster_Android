@@ -5,7 +5,7 @@ plugins {
 }
 
 android {
-    namespace = "com.example.day1_challenge"
+    namespace = "com.example.ai_roaster"
     compileSdk {
         version = release(37)
     }

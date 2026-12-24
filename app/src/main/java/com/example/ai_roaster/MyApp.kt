@@ -1,4 +1,4 @@
-package com.example.day1_challenge
+package com.example.ai_roaster
 
 import android.app.Application
 import android.content.pm.ApplicationInfo

@@ -1,6 +1,5 @@
-package com.example.day1_challenge.ui.theme
+package com.example.ai_roaster.ui.theme
 
-import android.app.Activity
 import android.os.Build
 import androidx.compose.foundation.isSystemInDarkTheme
 import androidx.compose.material3.MaterialTheme

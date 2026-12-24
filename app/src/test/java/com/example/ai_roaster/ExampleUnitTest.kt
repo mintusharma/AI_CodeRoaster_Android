@@ -1,4 +1,4 @@
-package com.example.day1_challenge
+package com.example.ai_roaster
 
 import org.junit.Test
 
